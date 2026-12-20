@@ -4,6 +4,7 @@
 - `cd` replacement: [zoxide](https://github.com/ajeetdsouza/zoxide)
 - `find` replacement: [fd](https://github.com/sharkdp/fd)
 - `grep` replacement: [ripgrep](https://github.com/burntsushi/ripgrep)
+- `ls` replacement: [eza](https://eza.rocks/)
 
 ## Requirements
 Install the following tools with OS package manager:
